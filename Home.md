@@ -1,16 +1,16 @@
-# **Welcome to the FPVout Club wiki!**
+# **Welcome to the FPV Out Club wiki!**
 ![digiview-banner](https://user-images.githubusercontent.com/956646/118431082-def7c080-b6d5-11eb-913e-40b6fc58a861.png)
 
 This wiki's main purpose is to provide information on our flagship software solution: **DigiView.**
 
-Below you will find helpful links to other wiki pages for information, community links, as well as the various software repositories if you wish to contribute.
+Below you will find helpful links to other wiki pages for information, community links, donation links, as well as the various software repositories if you wish to contribute.
 
 ## News and Community
 To stay up-to-date with the development of DigiView, ask questions, or just interact with all the awesome people who use and make DigiView, visit our Discord server [here.](https://discord.gg/4kUGdtAZJ5)
 
 ## Introduction
 
-**DigiView,** as a whole, is an open source, multi-platform set of apps that output the First-Person-View (more commonly known as **"FPV"**) feed of the DJI Digital FPV goggles to an external screen. 
+**DigiView** is an open source, multi-platform set of apps that output the First-Person-View (more commonly known as **"FPV"**) feed of the DJI Digital FPV goggles to an external screen. 
 
 FPV is a common technology used in the piloting of RC craft, allowing pilots to see from the perspective of their craft. The DJI Digital FPV system was the first digital HD transmission system to see widespread, mainstream adoption as an upgrade and alternative to the more traditional SD analog transmission systems. 
 
@@ -23,8 +23,11 @@ Through this combination of solutions, DigiView gives pilots and spectators much
 ## Getting started
 
 
+## Donating
+We ❤️ what we do, and this software will always be free! But if you feel like we've earned your support, **please consider donating** to the project at our [Open Collective page here.](https://opencollective.com/fpvout)
+
 ## Contributing
-If you wish to help out the project, you can find the various repositories here:
+Pull requests are welcome! If you wish to help out the project, you can find the various repositories here:
 
 [DigiView for Android](https://github.com/fpvout/DigiView-Android)
 
