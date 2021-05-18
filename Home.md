@@ -12,7 +12,7 @@ To stay up-to-date with the development of DigiView, ask questions, or just inte
 
 **DigiView** is an open source, multi-platform set of apps that output the First-Person-View (more commonly known as **"FPV"**) feed of the DJI Digital FPV goggles to an external screen. 
 
-FPV is a common technology used in the piloting of RC craft, allowing pilots to see from the perspective of their craft. The DJI Digital FPV system was the first digital HD transmission system to see widespread, mainstream adoption as an upgrade and alternative to the more traditional SD analog transmission systems. 
+FPV is a common technology used in the piloting of RC craft, allowing pilots to see from the perspective of their craft. The DJI Digital FPV system was the first digital HD transmission system to see widespread, mainstream adoption as an upgrade and alternative to more traditional SD analog transmission systems. 
 
 While there are many advantages that the DJI system has over the older analog systems, there has been one key piece of functionality missing that is popular among the FPV community: the ability for spectators to easily see what the pilot sees. Traditionally, the only way to accomplish this has been by using a wired connection from the goggles to a bespoke, expensive device known as the DJI Smart Controller. DigiView solves this gap in functionality by providing what DJI has not: **a free software-based solution.**
 
