@@ -1,4 +1,3 @@
-# Hardware Requirements
 ## Devices
 
 DigiView for Android uses libusb functions that are found in Android 7 and above. In general, most modern Android 7+ devices should be compatible, so long as USB OTG is supported on the device. 
