@@ -18,7 +18,7 @@ While there are many advantages that the DJI system has over the older analog sy
 
 The original DigiView is a desktop application designed to run on Windows, Linux, and MacOS. Its counterpart, **DigiView for Android**, provides a highly requested mobile solution as a native Android application. **DigiViewSBC** is an optimized version of DigiView designed to run on the Raspberry Pi, Jetson Nano, and other single-board-computers. Finally, **DigiView Web** is an exciting platform-agnostic web app that utilizes the WebUSB functionality of modern web browsers; DigiView Web can run on desktops, Android devices, and even Chromebooks.
 
-Through this combination of solutions, DigiView gives pilots and spectators much more flexibility, since they are no longer restricted by having to use the Smart Controller. Livestreaming, race broadcasting, and film directing are some examples of the things that DigiView enables by allowing users to stream their FPV feed to virtually any screen.
+Through this combination of solutions, DigiView gives pilots who want to output their feed much more flexibility, since they are no longer restricted by having to use the Smart Controller. Livestreaming, race broadcasting, and film directing are some examples of the things that DigiView enables by allowing users to stream their FPV feed to virtually any screen.
 
 ## Getting started
 [General Requirements](https://github.com/fpvout/fpvout.com/wiki/General-Requirements)
