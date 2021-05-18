@@ -16,12 +16,14 @@ FPV is a common technology used in the piloting of RC craft, allowing pilots to 
 
 While there are many advantages that the DJI system has over the older analog systems, there has been one key piece of functionality missing that is popular among the FPV community: the ability for spectators to easily see what the pilot sees. Traditionally, the only way to accomplish this has been by using a wired connection from the goggles to a bespoke, expensive device known as the DJI Smart Controller. DigiView solves this gap in functionality by providing what DJI has not: **a free software-based solution.**
 
-The original DigiView is a desktop application designed to run on Windows, Linux, and MacOS. Its counterpart, **DigiView for Android**, provides a highly requested mobile solution as a native Android application. Finally, **DigiView Web** is an exciting platform-agnostic web app that utilizes the WebUSB functionality of modern web browsers; DigiView Web can run on desktops, Android phones, and even Chromebooks.
+The original DigiView is a desktop application designed to run on Windows, Linux, and MacOS. Its counterpart, **DigiView for Android**, provides a highly requested mobile solution as a native Android application. **DigiViewSBC** is an optimized version of DigiView designed to run on the Raspberry Pi, Jetson Nano, and other single-board-computers. Finally, **DigiView Web** is an exciting platform-agnostic web app that utilizes the WebUSB functionality of modern web browsers; DigiView Web can run on desktops, Android phones, and even Chromebooks.
 
 Through this combination of solutions, DigiView gives pilots and spectators much more flexibility, since they are no longer restricted by having to use the Smart Controller. Livestreaming, race broadcasting, and film directing are some examples of the things that DigiView enables by allowing users to stream their FPV feed to virtually any screen.
 
 ## Getting started
-[Android Hardware Requirements](https://github.com/fpvout/fpvout.com/wiki/Android-Hardware-Requirements)
+[General Requirements](https://github.com/fpvout/fpvout.com/wiki/General-Requirements)
+
+[Android Requirements](https://github.com/fpvout/fpvout.com/wiki/Android-Hardware-Requirements)
 
 ## Donating
 We ❤️ what we do, and this software will always be free! But if you feel like we've earned your support, **please consider donating** to the project at our [Open Collective page here.](https://opencollective.com/fpvout)
