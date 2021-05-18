@@ -1,5 +1,11 @@
 ## Operating Systems and Platforms
-DigiView currently supports viewing on Windows, Linux, MacOS, Android, Chrome (including Chromebooks), as well as other web browsers that support WebUSB. Versions of Digiview are also available for the Raspberry Pi and other single-board-computers.
+DigiView currently supports viewing on 
+* desktops that run Windows, Linux, and MacOS
+* mobile devices running Android
+* Chrome web browsers (including Chromebooks), as well as other web browsers that support WebUSB
+* single-board-computers, i.e. Raspberry Pi, Jetson Nano, etc.
+
+You will need to download and install the appropriate app for your platform (except for DigiView Web, which is run by visiting live.fpvout.com in your web browser, and is mostly platform-agnostic).
 
 iOS devices are **NOT** supported (yes, even through Chrome), and are likely to never be supported. This is due to Apple not including libusb functions in iOS.
 
