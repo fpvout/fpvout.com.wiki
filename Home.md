@@ -26,7 +26,7 @@ Through this combination of solutions, DigiView gives pilots and spectators much
 [Android Requirements](https://github.com/fpvout/fpvout.com/wiki/Android-Requirements)
 
 ## Donating
-We ❤️ what we do, and this software will always be free! But if you feel like we've earned your support, **please consider donating** to the project at our [Open Collective page here.](https://opencollective.com/fpvout)
+This software was made with ❤️ and will always be free! But if you feel like we've earned your support, **please consider donating** to the project at our [Open Collective page here.](https://opencollective.com/fpvout)
 
 ## Contributing
 Pull requests are welcome! If you wish to help out the project, you can find the various repositories here:
