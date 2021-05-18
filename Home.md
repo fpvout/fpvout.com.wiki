@@ -21,7 +21,7 @@ The original DigiView is a desktop application designed to run on Windows, Linux
 Through this combination of solutions, DigiView gives pilots and spectators much more flexibility, since they are no longer restricted by having to use the Smart Controller. Livestreaming, race broadcasting, and film directing are some examples of the things that DigiView enables by allowing users to stream their FPV feed to virtually any screen.
 
 ## Getting started
-
+[Android Hardware Requirements](https://github.com/fpvout/fpvout.com/wiki/Android-Hardware-Requirements)
 
 ## Donating
 We ❤️ what we do, and this software will always be free! But if you feel like we've earned your support, **please consider donating** to the project at our [Open Collective page here.](https://opencollective.com/fpvout)
