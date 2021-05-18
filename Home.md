@@ -27,6 +27,8 @@ Through this combination of solutions, DigiView gives pilots who want to output 
 
 [Android Requirements](https://github.com/fpvout/fpvout.com/wiki/Android-Requirements)
 
+[Basic Usage Quick Guide](https://github.com/fpvout/fpvout.com/wiki/Basic-Usage-Quick-Guide)
+
 ## Donating
 This software was made with ❤️ and will always be free! But if you feel like we've earned your support, **please consider donating** to the project at our [Open Collective page here.](https://opencollective.com/fpvout)
 
@@ -36,3 +38,5 @@ Pull requests are welcome! If you wish to help out the project, you can find the
 [DigiView for Android](https://github.com/fpvout/DigiView-Android)
 
 [DigiView Web](https://github.com/fpvout/live.fpvout.com)
+
+[DigiView SBC](https://github.com/fpvout/DigiView-SBC)
