@@ -11,7 +11,7 @@
 
 ## Desktop Setup and Usage Guide
 
-**_DigiView Desktop is currently still in its original proof-of-concept page as originally compiled and organized by [tenten8401.](https://github.com/tenten8401) As such, using this requires some amount of manual effort and minor computer-related knowledge, but is still relatively easy to use. We plan on replacing this solution with a more elegant and user-friendly set up in the very near future. If you find this process difficult, you can always visit [live.fpvout.com](live.fpvout.com), which will work on nearly any computer._**
+**_DigiView Desktop is currently still in its original proof-of-concept stage as originally compiled and organized by [tenten8401.](https://github.com/tenten8401) As such, using this requires some amount of manual effort and minor computer-related knowledge, but is still relatively easy to use. We plan on replacing this solution with a more elegant and user-friendly set up in the very near future. If you find this process difficult, you can always visit [live.fpvout.com](live.fpvout.com), which will work on nearly any computer._**
 
 * Download the following zip file: [https://b3yond.d3vl.com/DJIVideoOut.zip](https://b3yond.d3vl.com/DJIVideoOut.zip) Extract the contents of the zip to place of your choosing. It is recommended to keep everything consolidated in one folder.
 
