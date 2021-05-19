@@ -39,7 +39,7 @@ _Because we can't account for all the different types of system configurations, 
 
 * After running the chosen file, power on your Airunit/Vista. Video should start playing within a few seconds.
 
-  * PLEASE NOTE: If you are using the Caddx Vista, it is HIGHLY recommended you turn off "auto-temp protection". This can be done in the goggles' settings menu after the goggles and Vista connect, found in the "Device: sub-menu. If you do not get video after turning this off, unplug/replug the goggles. If you NEED to run auto-temp protection, then video _should_ play once the craft is armed, though this is not always consistent.
+  * PLEASE NOTE: If you are using the Caddx Vista, it is **HIGHLY** recommended you turn OFF ***"auto-temp protection"***. This can be done in the goggles' settings menu after the goggles and Vista connect, found in the "Device: sub-menu. If you do not get video after turning this off, unplug/replug the goggles. If you NEED to run auto-temp protection, then video _should_ play once the craft is armed, though this is not always consistent.
 
 * Lastly, if you see LIBUSB_ERROR_NOT_FOUND, re-run the driver install step above.
 
