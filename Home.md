@@ -29,7 +29,7 @@ Through this combination of solutions, DigiView gives pilots who want to output 
 
 [Basic Usage Quick Guide](https://github.com/fpvout/fpvout.com/wiki/Basic-Usage-Quick-Guide)
 
-[Device Specific Setup and Usage](https://github.com/fpvout/fpvout.com/wiki/Basic-Usage-Quick-Guide#in-depth-guidesinstallationsetup)
+[Device Specific Setup and Usage](https://github.com/fpvout/fpvout.com/wiki/Device-Specific-Setup-and-Usage)
 
 ## Donating
 This software was made with ❤️ and will always be free! But if you feel like we've earned your support, **please consider donating** to the project at our [Open Collective page here.](https://opencollective.com/fpvout)
