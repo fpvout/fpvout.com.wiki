@@ -11,8 +11,9 @@
 
 ## Desktop Setup and Usage Guide
 
-**_DigiView Desktop is currently still in its original proof-of-concept stage as originally written by [Joonas,](https://fpv.wtf/) and compiled and organized by [tenten8401.](https://github.com/tenten8401) As such, using this requires some amount of manual effort and minor computer-related knowledge, but is still relatively easy to use. We plan on replacing this solution with a more elegant and user-friendly set up in the very near future. If you find this process difficult, you can always use the web app version at [live.fpvout.com](live.fpvout.com), which will work on nearly any computer._**
+**_DigiView is currently using the original proof-of-concept as originally written by [Joonas,](https://fpv.wtf/) and compiled and organized by [tenten8401.](https://github.com/tenten8401), belovedly known as VOC-POC. As such, using this requires some amount of manual effort and minor computer-related knowledge, but is still relatively easy to use. We plan on replacing this solution with a more elegant and user-friendly set up in the very near future. If you find this process difficult, you can always use the web app version at [live.fpvout.com](live.fpvout.com), which will work on nearly any computer. However, the following driver installation steps will still need to be performed. Go down to the [Web](#web-setup-and-usage-guide) section for more details._**
 
+### Driver installation
 * Download the following zip file: [https://b3yond.d3vl.com/DJIVideoOut.zip](https://b3yond.d3vl.com/DJIVideoOut.zip). Extract the contents of the zip to place of your choosing. It is recommended to keep everything consolidated in one folder.
 
 * Turn your DJI goggles on and plug them into USB. There's no need to turn on the vista/air unit just yet.
@@ -20,22 +21,21 @@
 * Go to the folder where you extracted the zip, and locate and run the "Install Drivers.exe" file 
 
 * In the drop down list of connected devices near the top of the program, there should be an entry called "Bulk interface", select it. Click install drivers, and then wait. This may take several minutes depending on your computer, and there may not be an progress indicator. Once finished, close the program.
-<br/><br/>
 
+### Running the program
 * Go back to the folder where the extracted files are. Inside, there are four different versions of the DigiView player. The first two are: 
 
-  * **DigiView Desktop.bat** - This is the default playback program and the most stable/compatible.
+  * **Run VOC.bat** - This is the default playback program and the most stable/compatible.
 
-  * **DigiView Desktop - experimental - Low Latency.bat** - This uses more aggressive encoding settings and typically results in a much lower latency video feed. Video frames may drop depending on system, but for a lot of users this works well.
+  * **Run VOC - experimental - Low Latency.bat** - This uses more aggressive encoding settings and typically results in a much lower latency video feed. Video frames may drop depending on system, but for a lot of users this works well.
 
 * If you have 2 different GPUs in your computer (these are typically laptops with a separate dedicated GPU, or desktops that have a CPU with integrated graphics) you can opt to run the program on GPU #2 (this is typically the dedicated GPU and NOT the CPU integrated graphics) by running one of the following: 
 
-  * **DigiView Desktop - Hybrid GPU.bat**
+  * **Run VOC - Hybrid GPU.bat**
 
-  * **DigiView Desktop** - experimental - Low Latency - Hybrid GPU.bat**
+  * **Run VOC - experimental - Low Latency - Hybrid GPU.bat**
 
 _Because we can't account for all the different types of system configurations, you should always try to use the normal, **non-hybrid** files first, and only switch to use using the hybrid files if you experience performance issues._
-<br/><br/>
 
 * After running the chosen file, power on your Airunit/Vista. Video should start playing within a few seconds.
 
@@ -43,7 +43,7 @@ _Because we can't account for all the different types of system configurations, 
 
 * Lastly, if you see LIBUSB_ERROR_NOT_FOUND, re-run the driver install step above.
 
-
+<br/><br/>
 ## Android Setup and Usage Guide
 _coming soon_
 
@@ -52,3 +52,6 @@ _coming soon_
 
 ## Web Setup and Usage Guide
 _coming soon_
+record keeping: https://zadig.akeo.ie/
+https://github.com/pbatard/libwdi/releases/download/b730/zadig-2.5.exe
+zadig from CLI for auto driver install on the desktop version https://github.com/pbatard/libwdi/blob/master/examples/wdi-simple.c
