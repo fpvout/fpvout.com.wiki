@@ -5,7 +5,7 @@ DigiView is set up to be as plug-and-play as possible; in many cases the experie
 If you are using the Caddx Vista, it is **HIGHLY** recommended to turn off "auto-temp protection" (this is done in the goggles settings while the goggles and Vista are on and connected). While in theory the goggles will start outputting video once the craft is armed with auto-temp protection on, we have found in our testing that this _extremely_ inconsistent. If you experience any issues getting video to play, please turn this off.
 
 ### Connection/Launch order
-While there is no set power on, launch, or connection order programmed in DigiView, we have found the least amount of issues arise when doing things in the following order:
+While there is no specific power on, launch, or connection order set in DigiView, we have found the least amount of issues arise when doing things in the following order:
 * Power on your googles.
 * Power on your craft.
 * Wait for the craft and goggles to be fully connected. You'll know this has happened when you can see an image in the goggles and the DJI OSD has appeared on screen. _(this step isn't necessary, but if you experience issues then it is recommended)_
@@ -16,3 +16,13 @@ While there is no set power on, launch, or connection order programmed in DigiVi
 If there is no video after a few seconds, or if it's frozen or playing slowly, unplug/replug the USB cable.
   * On Web, you will need to click the "connect to goggles" icon first, then select your goggles from the next pop up (goggles will be listed as "pigeon"). Video should then start.
 
+## In-depth guides/Installation/Setup
+For specific instructions for your particular device, please refer to the following guides:
+
+Desktop Setup and Usage Guide _coming soon_
+
+Android Setup and Usage Guide _coming soon_
+
+Single-board-computer Setup and Usage Guide _coming soon_
+
+Web Setup and Usage Guide _coming soon_
