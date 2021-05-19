@@ -19,10 +19,10 @@ If there is no video after a few seconds, or if it's frozen or playing slowly, u
 ## In-depth guides/Installation/Setup
 For specific instructions for your particular device, please refer to the following guides:
 
-Desktop Setup and Usage Guide _coming soon_
+[Desktop Setup and Usage Guide](https://github.com/fpvout/fpvout.com/wiki/Device-Specific-Setup-and-Usage-Guide#desktop-setup-and-usage-guide)
 
-Android Setup and Usage Guide _coming soon_
+[Android Setup and Usage Guide](https://github.com/fpvout/fpvout.com/wiki/Device-Specific-Setup-and-Usage-Guide#android-setup-and-usage-guide)
 
-Single-board-computer Setup and Usage Guide _coming soon_
+[Single-board-computer Setup and Usage Guide](https://github.com/fpvout/fpvout.com/wiki/Device-Specific-Setup-and-Usage-Guide#single-board-computer-setup-and-usage-guide)
 
-Web Setup and Usage Guide _coming soon_
+[Web Setup and Usage Guide](https://github.com/fpvout/fpvout.com/wiki/Device-Specific-Setup-and-Usage-Guide#web-setup-and-usage-guide)
