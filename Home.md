@@ -35,6 +35,10 @@ This software was made with ❤️ and will always be free! But if you feel like
 ## Contributing
 Pull requests are welcome! If you wish to help out the project, you can find the various repositories here:
 
+DigiView Engine _Coming Soon_
+
+DigiView Desktop _Coming Soon_
+
 [DigiView for Android](https://github.com/fpvout/DigiView-Android)
 
 [DigiView Web](https://github.com/fpvout/live.fpvout.com)
