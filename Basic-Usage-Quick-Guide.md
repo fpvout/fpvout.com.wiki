@@ -4,7 +4,7 @@ DigiView is set up to be as plug-and-play as possible; in many cases the experie
 ### Important Considerations
 If you are using the Caddx Vista, it is **HIGHLY** recommended to turn off "auto-temp protection" (this is done in the goggles settings while the goggles and Vista are on and connected). While in theory the goggles will start outputting video once the craft is armed with auto-temp protection on, we have found in our testing that this _extremely_ inconsistent. If you experience any issues getting video to play, please turn this off.
 
-### Setup/Connection order
+### Connection/Launch order
 While there is no set power on, launch, or connection order programmed in DigiView, we have found the least amount of issues arise when doing things in the following order:
 * Power on your googles.
 * Power on your craft.
