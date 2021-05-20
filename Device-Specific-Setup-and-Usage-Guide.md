@@ -47,11 +47,14 @@ _Because we can't account for all the different types of system configurations, 
 ## Android Setup and Usage Guide
 ***DigiView Android is currently in active development in preparation for our our Beta and Google Play launch. As such, the UI is still in development. This guide will be completed once the workflow is in a consistent state. For now, please refer to the [README.](https://github.com/fpvout/DigiView-Android/blob/dev/README.md)***
 
+<br/><br/>
 ## Single-Board-Computer Setup and Usage Guide
 _coming soon_
 
 ## Web Setup and Usage Guide
 _coming soon_
+
+_archiving for wiki editors:
 record keeping: https://zadig.akeo.ie/
 https://github.com/pbatard/libwdi/releases/download/b730/zadig-2.5.exe
-zadig from CLI for auto driver install on the desktop version https://github.com/pbatard/libwdi/blob/master/examples/wdi-simple.c
+zadig from CLI for auto driver install on the desktop version https://github.com/pbatard/libwdi/blob/master/examples/wdi-simple.c_
