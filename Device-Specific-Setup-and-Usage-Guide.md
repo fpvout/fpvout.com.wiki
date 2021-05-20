@@ -45,7 +45,7 @@ _Because we can't account for all the different types of system configurations, 
 
 <br/><br/>
 ## Android Setup and Usage Guide
-_coming soon_
+***DigiView Android is currently in active development in preparation for our our Beta and Google Play launch. As such, the UI is still in development. This guide will be completed once the workflow is in a consistent state. For now, please refer to the [README.](https://github.com/fpvout/DigiView-Android/blob/dev/README.md)***
 
 ## Single-Board-Computer Setup and Usage Guide
 _coming soon_
