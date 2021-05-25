@@ -39,7 +39,7 @@ Pull requests are welcome! If you wish to help out the project, you can find the
 
 DigiView Engine _Coming Soon_
 
-DigiView Desktop _Coming Soon_
+DigiView Desktop _Coming Soon_ (For now you can contribute to the original proof-of-concept at [https://github.com/fpv-wtf/voc-poc](https://github.com/fpv-wtf/voc-poc))
 
 [DigiView for Android](https://github.com/fpvout/DigiView-Android)
 
