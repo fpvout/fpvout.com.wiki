@@ -1,4 +1,4 @@
-# under construction
+### This page is under active construction
 
 # Platforms/Devices
 [Desktop](#desktop-setup-and-usage-guide)
@@ -49,46 +49,13 @@ _Because we can't account for all the different types of system configurations, 
 
 <br/><br/>
 ## Single-Board-Computer Setup and Usage Guide
-_coming soon_
-
-### ***Draft constructions***
-### Installation
-
-* Download the latest release from here [https://github.com/fpvout/DigiView-SBC/releases](https://github.com/fpvout/DigiView-SBC/releases)
-
-This image is compatible with Pi2B and better, and can be run on Pi Zero by changing the GPU memory allocation (See README.MD for details).
-
-Unzip and flash to a MicroSD card using a tool like Balena Etcher.
-
-Connect a monitor, then connect power supply to the Pi (The Pi will boot twice the first time you power it up).
-The first time you boot, you should expect it to take a while and reboot itself. Be patient and don't interrupt the Pi, this is normal behavior.
-
-When the DigiView logo is on the screen, power your air unit and goggles, then attach your goggles to the Pi.
-
-Your FPV feed should start playing. If it doesn't show up in a few seconds, replug the goggles into the Pi.
-
-When you're done, disconnect the USB and the app will close.
-
-There are two ways to shut down the Pi without a mouse and keyboard. If you have a touch screen, you can long press on the desktop and select Shutdown from the menu that appears. If you don't have a touch screen, the other option is to pull GPIO 26 to ground for 5 seconds (i.e., with a momentary switch between GPIO 26 and the ground pin adjacent to GPIO 26).
-
-username: fpvout
-password: fpvout
-
-See the Readme.md file for more information.
-Power on our Raspberry Pi and wait for it to boot fully.
-You must have a monitor of some kind connected to the SBC before booting the Pi.
-Power on your googles.
-Power your drone.
-Wait for the link to be established.
-Plug the USB cable into a USB port your Raspberry Pi.
-Streaming is triggered when the Goggles are connected to the Pi via USB, so you should see video shortly after plugging in.
-If video latency is poor or image quality is bad, try replugging the USB.
-It is strongly recommended that you plug/unplug the Pi end of the cable: you would rather wear out the connector on the Pi than your goggles!
+***DigiView-SBC is currently in rapid, active development, and usage flows are subject to change quickly. As such, any wiki instructions would be quickly outdated. For now, please refer to the [README](https://github.com/fpvout/DigiView-SBC/blob/main/README.md). This wiki will be updated once the project is in a more predictable state.***
 
 <br/><br/>
 ## Web Setup and Usage Guide
 _coming soon_
 
+## ***users, please ignore***
 _archiving for wiki editors:
 record keeping: https://zadig.akeo.ie/
 https://github.com/pbatard/libwdi/releases/download/b730/zadig-2.5.exe
