@@ -17,9 +17,10 @@ Caddx Airunit, Caddx Nebula Pro, DJI FPV Camera
 
 ### V1 Goggles PCB
 (From FCC Document https://fccid.io/SS3-P1GS1902/Internal-Photos/Int-Photos-4371998.pdf)
-||||
-|:-------------------------:|:-------------------------:|:-------------------------:|
-| ![Top](https://user-images.githubusercontent.com/21148384/121822871-6155af00-cc99-11eb-9533-232492c1b9cb.png) | ![Top (RF)](https://user-images.githubusercontent.com/21148384/121822878-6c104400-cc99-11eb-8716-417692ee82b3.png) | ![Bottom](https://user-images.githubusercontent.com/21148384/121822885-74687f00-cc99-11eb-86d3-eca4e57eacc7.png) |
+|||
+|:-------------------------:|:-------------------------:|
+| ![Top](https://user-images.githubusercontent.com/21148384/121822871-6155af00-cc99-11eb-9533-232492c1b9cb.png) | ![Top (RF)](https://user-images.githubusercontent.com/21148384/121822878-6c104400-cc99-11eb-8716-417692ee82b3.png) | 
+![Bottom](https://user-images.githubusercontent.com/21148384/121822885-74687f00-cc99-11eb-86d3-eca4e57eacc7.png) 
 
 ### MiPi CSI Pinout on the Vista/AU (Work In Progress)
 ![Hirose DF56c-26s Pinout](https://user-images.githubusercontent.com/21148384/121822544-8812e600-cc97-11eb-93b2-94345ca27691.jpg)
