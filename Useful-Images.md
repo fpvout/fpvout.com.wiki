@@ -11,8 +11,11 @@ Images are posted in the discord server regularly but then lost as the chat prog
 
 
 ### Camera PCBs
-Caddx Airunit, Caddx Nebula Pro, DJI FPV Camera
-![Caddx Airunit, Caddx Nebula Pro, DJI FPV Camera](https://user-images.githubusercontent.com/21148384/121822600-da540700-cc97-11eb-9254-a7a68618aa24.jpeg)
+| CAMERA | FRONT | BACK |
+|:-------------------------:|:-------------------------:|:-------------------------:|
+| Original DJI Camera | ![dji_camera_front](https://user-images.githubusercontent.com/21148384/122098400-b3691280-ce08-11eb-828c-a52f806f656c.png) | ![dji_camera_back](https://user-images.githubusercontent.com/21148384/122097067-2b363d80-ce07-11eb-83f0-10e5f1ae62f1.png) |
+| Caddx Nebula Pro | ![caddx_nebula_pro_front](https://user-images.githubusercontent.com/21148384/122097121-38532c80-ce07-11eb-9fb3-cf5fa69d017c.png) | ![caddx_nebula_pro_back](https://user-images.githubusercontent.com/21148384/122097104-34bfa580-ce07-11eb-992e-329f36ec06d4.png) |
+| Caddx Airunit Camera | ![no_image](https://user-images.githubusercontent.com/21148384/122098022-39d12480-ce08-11eb-8396-4c8c4441bf9c.png) | ![caddx_airunit_back](https://user-images.githubusercontent.com/21148384/122097088-31c4b500-ce07-11eb-9ee9-5f4b8d761e26.png) |
 
 
 ### V1 Goggles PCB
