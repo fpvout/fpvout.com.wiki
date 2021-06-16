@@ -3,10 +3,18 @@ Images are posted in the discord server regularly but then lost as the chat prog
 
 ### Caddx Vista PCB
 
-| TOP | BOTTOM |
-|:-------------------------:|:-------------------------:|
-|![Board 1 - Top](https://user-images.githubusercontent.com/21148384/121822490-46823b00-cc97-11eb-8f59-40058a083040.jpeg) |![Board 1 - Bottom](https://user-images.githubusercontent.com/21148384/121822496-484bfe80-cc97-11eb-94eb-42c2f4b4cec2.jpeg) |
-| ![Board 2 - Bottom](https://user-images.githubusercontent.com/21148384/121822491-471ad180-cc97-11eb-94a6-5fa399e8fa47.jpeg) | ![Board 2 - Top](https://user-images.githubusercontent.com/21148384/121822492-47b36800-cc97-11eb-9c1a-82bcf4fc7f87.jpeg)  |
+| BOARD | TOP | BOTTOM |
+|:-------------------------:|:-------------------------:|:-------------------------:|
+| Board 1 |![Board 1 - Top](https://user-images.githubusercontent.com/21148384/121822490-46823b00-cc97-11eb-8f59-40058a083040.jpeg) |![Board 1 - Bottom](https://user-images.githubusercontent.com/21148384/121822496-484bfe80-cc97-11eb-94eb-42c2f4b4cec2.jpeg) |
+| Board 2 | ![Board 2 - Bottom](https://user-images.githubusercontent.com/21148384/121822491-471ad180-cc97-11eb-94a6-5fa399e8fa47.jpeg) | ![Board 2 - Top](https://user-images.githubusercontent.com/21148384/121822492-47b36800-cc97-11eb-9c1a-82bcf4fc7f87.jpeg)  |
+
+### DJI Air Unit PCB
+
+| BOARD | TOP | BOTTOM |
+|:-------------------------:|:-------------------------:|:-------------------------:|
+| Board 1 | ![airunit_board1_top](https://user-images.githubusercontent.com/21148384/122141295-f2b55480-ce44-11eb-8080-23f70d757c16.jpg) |![no_image](https://user-images.githubusercontent.com/21148384/122098022-39d12480-ce08-11eb-8396-4c8c4441bf9c.png) |
+
+<!-- | Board 2 | ![no_image](https://user-images.githubusercontent.com/21148384/122098022-39d12480-ce08-11eb-8396-4c8c4441bf9c.png) | ![no_image](https://user-images.githubusercontent.com/21148384/122098022-39d12480-ce08-11eb-8396-4c8c4441bf9c.png)  | -->
 
 
 
