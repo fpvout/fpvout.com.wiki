@@ -12,9 +12,8 @@ Images are posted in the discord server regularly but then lost as the chat prog
 
 | BOARD | TOP | BOTTOM |
 |:-------------------------:|:-------------------------:|:-------------------------:|
-| Board 1 | ![airunit_board1_top](https://user-images.githubusercontent.com/21148384/122141295-f2b55480-ce44-11eb-8080-23f70d757c16.jpg) |![no_image](https://user-images.githubusercontent.com/21148384/122098022-39d12480-ce08-11eb-8396-4c8c4441bf9c.png) |
-
-<!-- | Board 2 | ![no_image](https://user-images.githubusercontent.com/21148384/122098022-39d12480-ce08-11eb-8396-4c8c4441bf9c.png) | ![no_image](https://user-images.githubusercontent.com/21148384/122098022-39d12480-ce08-11eb-8396-4c8c4441bf9c.png)  | -->
+| Board 1 | ![board_1_top](https://user-images.githubusercontent.com/21148384/122296942-eb4c8480-cef2-11eb-8006-093877293eaa.jpg) | ![board_1_bottom](https://user-images.githubusercontent.com/21148384/122296945-ebe51b00-cef2-11eb-8bf3-720353ee7baf.jpg) |
+| Board 2 | ![board_2_top](https://user-images.githubusercontent.com/21148384/122296950-ed164800-cef2-11eb-9b1b-9e1e2f018835.jpg) | ![board_2_bottom](https://user-images.githubusercontent.com/21148384/122296947-ec7db180-cef2-11eb-81c1-aadc544f1e65.jpg)  |
 
 
 
